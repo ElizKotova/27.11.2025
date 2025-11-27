@@ -1,0 +1,40 @@
+{
+  "1": {
+    "id": 1,
+    "links": {
+      "google.com": "avaliable",
+      "malformedlink.gg": "not avaliable"
+    },
+    "time": "2025-11-26T23:10:28.7851931+03:00"
+  },
+  "2": {
+    "id": 2,
+    "links": {
+      "gg.c": "not avaliable",
+      "yandex.ru": "avaliable"
+    },
+    "time": "2025-11-26T23:10:34.2166811+03:00"
+  },
+  "3": {
+    "id": 3,
+    "links": {
+      "google.com": "avaliable",
+      "malformedlink.gg": "not avaliable"
+    },
+    "time": "2025-11-27T15:53:35.0305319+03:00"
+  },
+  "4": {
+    "id": 4,
+    "links": {
+      "google.com": "avaliable"
+    },
+    "time": "2025-11-27T15:54:28.7754969+03:00"
+  },
+  "5": {
+    "id": 5,
+    "links": {
+      "yandex.ru": "avaliable"
+    },
+    "time": "2025-11-27T15:56:31.9257149+03:00"
+  }
+}
